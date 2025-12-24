@@ -17,6 +17,14 @@ The easiest way to install Logly-Zig is using the `zig fetch` command:
 zig fetch --save https://github.com/muhammad-fiaz/logly.zig/archive/refs/tags/0.0.9.tar.gz
 ```
 
+or
+
+For Nightly/PreRelease, use this command:
+
+```bash
+zig fetch --save git+https://github.com/muhammad-fiaz/logly.zig.git
+```
+
 This command automatically:
 1. Downloads the package
 2. Calculates the hash
