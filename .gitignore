@@ -9,7 +9,6 @@ zig-pkg/
 logs/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -43,3 +42,5 @@ logs_test_batch
 *.jsonl
 *.zip
 *.prom
+config.bat
+node_modules
