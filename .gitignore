@@ -5,7 +5,6 @@ zig-out/
 zig-pkg/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -49,3 +48,5 @@ docs/.vitepress/dist
 logs/
 logs_dynamic/
 logs_test_batch/
+config.bat
+node_modules
