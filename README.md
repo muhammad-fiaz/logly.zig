@@ -12,8 +12,6 @@
 <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos-blue" alt="Supported Platforms">
 <a href="https://github.com/muhammad-fiaz/logly.zig/actions/workflows/github-code-scanning/codeql"><img src="https://github.com/muhammad-fiaz/logly.zig/actions/workflows/github-code-scanning/codeql/badge.svg" alt="CodeQL"></a>
 <a href="https://github.com/muhammad-fiaz/logly.zig/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/logly.zig?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
-<a href="https://pay.muhammadfiaz.com"><img src="https://img.shields.io/badge/Sponsor-pay.muhammadfiaz.com-ff69b4?style=flat&logo=heart" alt="Sponsor"></a>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/Sponsor-GitHub-pink?style=social&logo=github" alt="GitHub Sponsors"></a>
 <a href="https://hits.sh/muhammad-fiaz/logly.zig/"><img src="https://hits.sh/muhammad-fiaz/logly.zig.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
 
 <p><em>A fast, high-performance structured logging library for Zig.</em></p>
@@ -22,16 +20,16 @@
 <a href="https://muhammad-fiaz.github.io/logly.zig/api/logger">API Reference</a> |
 <a href="https://muhammad-fiaz.github.io/logly.zig/guide/quick-start">Quick Start</a> |
 <a href="CONTRIBUTING.md">Contributing</a></b>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 </div>
-
 
 A production-grade, high-performance structured logging library for Zig, designed with a clean, intuitive, and developer-friendly API.
 
 > [!NOTE]
 > This Project aims to be production ready, while it is relatively new project you can find some interesting features which may simplify your zig project logging.
 
-**⭐️ If you love `logly.zig`, make sure to give it a star! ⭐️**
+** If you love `logly.zig`, make sure to give it a star! **
 
 ---
 
@@ -40,50 +38,50 @@ A production-grade, high-performance structured logging library for Zig, designe
 
 - [Prerequisites](#prerequisites)
 - [Supported Platforms](#supported-platforms)
-  - [Color Support](#color-support)
+ - [Color Support](#color-support)
 - [Installation](#installation)
-  - [Method 1: Zig Fetch (Recommended Stable)](#method-1-zig-fetch-recommended-stable)
-  - [Method 2: Manual Configuration](#method-2-manual-configuration)
-  - [Method 3: Building from Source](#method-3-building-from-source)
+ - [Method 1: Zig Fetch (Recommended Stable)](#method-1-zig-fetch-recommended-stable)
+ - [Method 2: Manual Configuration](#method-2-manual-configuration)
+ - [Method 3: Building from Source](#method-3-building-from-source)
 - [Quick Start](#quick-start)
 - [Allocator Usage](#allocator-usage)
 - [Explicit I/O Architecture](#explicit-io-architecture)
 - [Usage Examples](#usage-examples)
-  - [File Logging](#file-logging)
-  - [File Rotation](#file-rotation)
-  - [JSON Logging](#json-logging)
-  - [Color Modes](#color-modes)
-  - [Context Binding](#context-binding)
-  - [Callbacks](#callbacks)
-  - [Custom Log Levels](#custom-log-levels)
-  - [Multiple Sinks](#multiple-sinks)
-  - [Service Identity](#service-identity)
-  - [Distributed Tracing](#distributed-tracing)
-  - [OpenTelemetry Integration](#opentelemetry-integration)
-    - [Basic Telemetry Setup](#basic-telemetry-setup)
-    - [W3C Trace Context Propagation](#w3c-trace-context-propagation)
-    - [Baggage Context](#baggage-context)
-    - [Supported Providers](#supported-providers)
-  - [Filtering](#filtering)
-  - [Sampling](#sampling)
-  - [Redaction](#redaction)
-  - [Metrics](#metrics)
-  - [Log-Only and Display-Only Modes](#log-only-and-display-only-modes)
-  - [Production Configuration](#production-configuration)
+ - [File Logging](#file-logging)
+ - [File Rotation](#file-rotation)
+ - [JSON Logging](#json-logging)
+ - [Color Modes](#color-modes)
+ - [Context Binding](#context-binding)
+ - [Callbacks](#callbacks)
+ - [Custom Log Levels](#custom-log-levels)
+ - [Multiple Sinks](#multiple-sinks)
+ - [Service Identity](#service-identity)
+ - [Distributed Tracing](#distributed-tracing)
+ - [OpenTelemetry Integration](#opentelemetry-integration)
+ - [Basic Telemetry Setup](#basic-telemetry-setup)
+ - [W3C Trace Context Propagation](#w3c-trace-context-propagation)
+ - [Baggage Context](#baggage-context)
+ - [Supported Providers](#supported-providers)
+ - [Filtering](#filtering)
+ - [Sampling](#sampling)
+ - [Redaction](#redaction)
+ - [Metrics](#metrics)
+ - [Log-Only and Display-Only Modes](#log-only-and-display-only-modes)
+ - [Production Configuration](#production-configuration)
 - [Configuration](#configuration)
-  - [Module Configuration](#module-configuration)
+ - [Module Configuration](#module-configuration)
 - [Log Levels](#log-levels)
-  - [Sink Management Aliases](#sink-management-aliases)
+ - [Sink Management Aliases](#sink-management-aliases)
 - [Rotation Intervals](#rotation-intervals)
 - [Performance \& Benchmarks](#performance--benchmarks)
-  - [Benchmark Results](#benchmark-results)
-  - [Summary](#summary)
-  - [Reproducing the Benchmark Results](#reproducing-the-benchmark-results)
-    - [Performance Notes](#performance-notes)
+ - [Benchmark Results](#benchmark-results)
+ - [Summary](#summary)
+ - [Reproducing the Benchmark Results](#reproducing-the-benchmark-results)
+ - [Performance Notes](#performance-notes)
 - [Building](#building)
 - [Documentation](#documentation)
-  - [Online Documentation](#online-documentation)
-  - [Generating Local Documentation](#generating-local-documentation)
+ - [Online Documentation](#online-documentation)
+ - [Generating Local Documentation](#generating-local-documentation)
 - [Contributing](#contributing)
 - [License](#license)
 - [Links](#links)
@@ -170,10 +168,10 @@ Before installing Logly, ensure you have the following:
 | **Operating System** | Windows 10+, Linux, macOS | Cross-platform support |
 | **Terminal** | Any modern terminal | For colored output support |
 
-  > Verify your Zig installation by running `zig version` in your terminal.
-  > - For Zig 0.17.0+, use logly.zig version 0.2.3 or newer
-  > - For Zig 0.16.x, use logly.zig version 0.2.1
-  > - See Zig releases and downloads at [ziglang.org](https://ziglang.org/)
+ > Verify your Zig installation by running `zig version` in your terminal.
+ > - For Zig 0.17.0+, use logly.zig version 0.2.3 or newer
+ > - For Zig 0.16.x, use logly.zig version 0.2.1
+ > - See Zig releases and downloads at [ziglang.org](https://ziglang.org/)
 
 ---
 
@@ -206,30 +204,29 @@ Logly.Zig supports a wide range of platforms and architectures:
 
 ## Installation
 
-
 ### Method 1: Zig Fetch (Recommended Stable)
 
 The easiest way to add Logly to your project:
 
-  **For Zig 0.17.0+ (use `0.2.3` or newer):**
+ **For Zig 0.17.0+ (use `0.2.3` or newer):**
 
-  ```bash
-  zig fetch --save https://github.com/muhammad-fiaz/logly.zig/archive/refs/tags/0.2.3.tar.gz
-  ```
+ ```bash
+ zig fetch --save https://github.com/muhammad-fiaz/logly.zig/archive/refs/tags/0.2.3.tar.gz
+ ```
 
-  **For Zig 0.16.x (use `0.2.1`):**
+ **For Zig 0.16.x (use `0.2.1`):**
 
-  ```bash
-  zig fetch --save https://github.com/muhammad-fiaz/logly.zig/archive/refs/tags/0.2.1.tar.gz
-  ```
+ ```bash
+ zig fetch --save https://github.com/muhammad-fiaz/logly.zig/archive/refs/tags/0.2.1.tar.gz
+ ```
 
-  **For Zig 0.15.0 (use `0.1.7` or earlier):**
+ **For Zig 0.15.0 (use `0.1.7` or earlier):**
 
-  ```bash
-  zig fetch --save https://github.com/muhammad-fiaz/logly.zig/archive/refs/tags/0.1.7.tar.gz
-  ```
+ ```bash
+ zig fetch --save https://github.com/muhammad-fiaz/logly.zig/archive/refs/tags/0.1.7.tar.gz
+ ```
 
-  This automatically adds the dependency with the correct hash to your `build.zig.zon`.
+ This automatically adds the dependency with the correct hash to your `build.zig.zon`.
 
 **For Nightly builds:**
 
@@ -245,15 +242,14 @@ Add to your `build.zig.zon`:
 
 **For Zig 0.17.0+ (use `0.2.3` or newer):**
 
-    ```zig
-    .dependencies = .{
-        .logly = .{
-            .url = "https://github.com/muhammad-fiaz/logly.zig/archive/refs/tags/0.2.3.tar.gz",
-            .hash = "...", // you needed to add hash here :)
-        },
-    },
-    ```
-
+ ```zig
+ .dependencies = .{
+ .logly = .{
+ .url = "https://github.com/muhammad-fiaz/logly.zig/archive/refs/tags/0.2.3.tar.gz",
+ .hash = "...", // you needed to add hash here :)
+ },
+ },
+ ```
 
 > [!NOTE]
 > Run `zig fetch --save <url>` to automatically get the correct hash, or run `zig build` and copy the expected hash from the error message.
@@ -262,8 +258,8 @@ Then in your `build.zig`:
 
 ```zig
 const logly = b.dependency("logly", .{
-    .target = target,
-    .optimize = optimize,
+ .target = target,
+ .optimize = optimize,
 });
 exe.root_module.addImport("logly", logly.module("logly"));
 ```
@@ -289,25 +285,25 @@ Assuming Logly is included in your project under `libs/logly.zig` and exposes it
 const std = @import("std");
 
 pub fn build(b: *std.Build) void {
-    const target = b.standardTargetOptions(.{});
-    const optimize = b.standardOptimizeOption(.{});
+ const target = b.standardTargetOptions(.{});
+ const optimize = b.standardOptimizeOption(.{});
 
-    const logly = b.createModule(.{
-        .root_source_file = b.path("libs/logly.zig/src/logly.zig"),
-        .target = target,
-        .optimize = optimize,
-    });
+ const logly = b.createModule(.{
+ .root_source_file = b.path("libs/logly.zig/src/logly.zig"),
+ .target = target,
+ .optimize = optimize,
+ });
 
-    const exe = b.addExecutable(.{
-        .name = "app",
-        .root_source_file = b.path("src/main.zig"),
-        .target = target,
-        .optimize = optimize,
-    });
+ const exe = b.addExecutable(.{
+ .name = "app",
+ .root_source_file = b.path("src/main.zig"),
+ .target = target,
+ .optimize = optimize,
+ });
 
-    exe.root_module.addImport("logly", logly);
+ exe.root_module.addImport("logly", logly);
 
-    b.installArtifact(exe);
+ b.installArtifact(exe);
 }
 ```
 
@@ -317,7 +313,6 @@ Import Logly in your application:
 const logly = @import("logly");
 ```
 
-
 ## Quick Start
 
 ```zig
@@ -325,32 +320,32 @@ const std = @import("std");
 const logly = @import("logly");
 
 pub fn main() !void {
-    var gpa = std.heap.DebugAllocator(.{}){};
-    defer _ = gpa.deinit();
-    const allocator = gpa.allocator();
+ var gpa = std.heap.DebugAllocator(.{}){};
+ defer _ = gpa.deinit();
+ const allocator = gpa.allocator();
 
-    // Enable ANSI colors (Windows requires explicit enable, Unix-like natively supports)
-     _ = logly.Terminal.enableAnsiColors();
+ // Enable ANSI colors (Windows requires explicit enable, Unix-like natively supports)
+ _ = logly.Terminal.enableAnsiColors();
 
-    // Create logger (console sink auto-enabled)
-    const logger = try logly.Logger.init(allocator);
-    defer logger.deinit();
+ // Create logger (console sink auto-enabled)
+ const logger = try logly.Logger.init(allocator);
+ defer logger.deinit();
 
-    // Log at different levels - entire line is colored!
-    try logger.trace("Detailed trace information", @src());   // Cyan with source location, make sure to enable show_filename/show_lineno in config
-    try logger.trace("Detailed trace information", null);   // Cyan with no source location
-    try logger.debug("Debug information", @src());            // Blue
-    try logger.info("Application started", @src());           // White
-    try logger.notice("Notice message", @src());              // Bright Cyan
-    try logger.success("Operation completed!", @src());       // Green
-    try logger.warn("Warning message", @src());               // Yellow (alias for .warning())
-    try logger.err("Error occurred", @src());                 // Red
-    try logger.fail("Operation failed", @src());              // Magenta
-    try logger.crit("Critical system error!", @src());        // Bright Red (alias for .critical())
-    try logger.fatal("Fatal system failure!", @src());        // White on Red (highest severity)
+ // Log at different levels - entire line is colored!
+ try logger.trace("Detailed trace information", @src()); // Cyan with source location, make sure to enable show_filename/show_lineno in config
+ try logger.trace("Detailed trace information", null); // Cyan with no source location
+ try logger.debug("Debug information", @src()); // Blue
+ try logger.info("Application started", @src()); // White
+ try logger.notice("Notice message", @src()); // Bright Cyan
+ try logger.success("Operation completed!", @src()); // Green
+ try logger.warn("Warning message", @src()); // Yellow (alias for .warning())
+ try logger.err("Error occurred", @src()); // Red
+ try logger.fail("Operation failed", @src()); // Magenta
+ try logger.crit("Critical system error!", @src()); // Bright Red (alias for .critical())
+ try logger.fatal("Fatal system failure!", @src()); // White on Red (highest severity)
 
-    // Auto flush is disabled by default; flush to ensure output is written
-    try logger.flush();
+ // Auto flush is disabled by default; flush to ensure output is written
+ try logger.flush();
 }
 ```
 
@@ -449,7 +444,7 @@ const logger = try logly.Logger.initWithConfig(allocator, config);
 defer logger.deinit();
 
  _ = try logger.add(.{
-    .path = "logs/app.log",
+ .path = "logs/app.log",
 });
 
 try logger.info("File-only message", @src());
@@ -470,7 +465,7 @@ logger.configure(config);
 
 // Add file sink using add() alias (same as addSink())
  _ = try logger.add(.{
-    .path = "logs/app.log",
+ .path = "logs/app.log",
 });
 
 try logger.info("Logging to file!", @src());
@@ -482,24 +477,24 @@ try logger.flush(); // Ensure data is written
 ```zig
 // Daily rotation with 7-day retention
  _ = try logger.add(.{
-    .path = "logs/daily.log",
-    .rotation = "daily",
-    .retention = 7,
+ .path = "logs/daily.log",
+ .rotation = "daily",
+ .retention = 7,
 });
 
 // Size-based rotation (10MB limit, keep 5 files)
  _ = try logger.add(.{
-    .path = "logs/app.log",
-    .sizeLimit = 10 * 1024 * 1024,
-    .retention = 5,
+ .path = "logs/app.log",
+ .sizeLimit = 10 * 1024 * 1024,
+ .retention = 5,
 });
 
 // Combined: rotate daily OR when 5MB reached
  _ = try logger.add(.{
-    .path = "logs/combined.log",
-    .rotation = "daily",
-    .sizeLimit = 5 * 1024 * 1024,
-    .retention = 10,
+ .path = "logs/combined.log",
+ .rotation = "daily",
+ .sizeLimit = 5 * 1024 * 1024,
+ .retention = 10,
 });
 ```
 
@@ -568,21 +563,21 @@ inside the array.
 ```zig
 // Console: text with vertical colors
 _ = try logger.addSink(.{
-    .name = "console",
-    .color = true,
+ .name = "console",
+ .color = true,
 });
 
 // File: plain text, never ANSI
 _ = try logger.addSink(.{
-    .path = "logs/app.log",
-    .color = false,
+ .path = "logs/app.log",
+ .color = false,
 });
 
 // JSON file kept machine-readable
 _ = try logger.addSink(.{
-    .path = "logs/app.json",
-    .format = .json,
-    .color = false,
+ .path = "logs/app.json",
+ .format = .json,
+ .color = false,
 });
 ```
 
@@ -625,10 +620,10 @@ logger.unbind("request_id"); // Clean up
 
 ```zig
 fn logCallback(record: *const logly.Record) !void {
-    if (record.level.priority() >= logly.Level.err.priority()) {
-        // Send alert, update metrics, etc.
-        std.debug.print("[ALERT] {s}\n", .{record.message});
-    }
+ if (record.level.priority() >= logly.Level.err.priority()) {
+ // Send alert, update metrics, etc.
+ std.debug.print("[ALERT] {s}\n", .{record.message});
+ }
 }
 
 logger.setLogCallback(&logCallback);
@@ -668,15 +663,15 @@ try logger.custom("AUDIT", "Written to file with custom level name", @src());
 
 // Application logs
  _ = try logger.addSink(.{
-    .path = "logs/app.log",
-    .rotation = "daily",
-    .retention = 7,
+ .path = "logs/app.log",
+ .rotation = "daily",
+ .retention = 7,
 });
 
 // Error-only file
  _ = try logger.addSink(.{
-    .path = "logs/errors.log",
-    .level = .err, // Only ERROR and above
+ .path = "logs/errors.log",
+ .level = .err, // Only ERROR and above
 });
 ```
 
@@ -687,12 +682,12 @@ Configure global service metadata for distributed environments:
 ```zig
 var config = logly.Config.default();
 config.distributed = .{
-    .enabled = true,
-    .serviceName = "payment-service",
-    .serviceVersion = "1.2.0",
-    .environment = "production",
-    .region = "us-west-2",
-    .instanceId = "pod-123",
+ .enabled = true,
+ .serviceName = "payment-service",
+ .serviceVersion = "1.2.0",
+ .environment = "production",
+ .region = "us-west-2",
+ .instanceId = "pod-123",
 };
 logger.configure(config);
 // Logs include service identity fields automatically
@@ -721,15 +716,15 @@ try logger.setTraceContextFromTraceparent(incoming_traceparent);
 
 // Export global context for outbound propagation
 if (try logger.getTraceparentHeader(allocator)) |traceparent| {
-    defer allocator.free(traceparent);
-    // Inject into HTTP headers or message metadata: traceparent: {traceparent}
+ defer allocator.free(traceparent);
+ // Inject into HTTP headers or message metadata: traceparent: {traceparent}
 }
 
 // Legacy span helper for nested operations
 {
-    var span = try logger.startSpan("database-query");
-    try logger.info("Executing query", @src());
-    try span.end(null, @src());
+ var span = try logger.startSpan("database-query");
+ try logger.info("Executing query", @src());
+ try span.end(null, @src());
 }
 
 // Clear global context
@@ -748,38 +743,38 @@ Logly provides OpenTelemetry support for distributed tracing, metrics, and conte
 const logly = @import("logly");
 
 pub fn main() !void {
-    var gpa = std.heap.DebugAllocator(.{}){};
-    defer _ = gpa.deinit();
-    const allocator = gpa.allocator();
+ var gpa = std.heap.DebugAllocator(.{}){};
+ defer _ = gpa.deinit();
+ const allocator = gpa.allocator();
 
-    // Configure Jaeger backend
-    var config = logly.TelemetryConfig.jaeger();
-    config.serviceName = "my-service";
-    config.serviceVersion = "1.0.0";
-    config.environment = "production";
+ // Configure Jaeger backend
+ var config = logly.TelemetryConfig.jaeger();
+ config.serviceName = "my-service";
+ config.serviceVersion = "1.0.0";
+ config.environment = "production";
 
-    var telemetry = try logly.Telemetry.init(allocator, config);
-    defer telemetry.deinit();
+ var telemetry = try logly.Telemetry.init(allocator, config);
+ defer telemetry.deinit();
 
-    // Create a span
-    var span = try telemetry.startSpan("http_request", .{ .kind = .server });
-    defer span.deinit();
+ // Create a span
+ var span = try telemetry.startSpan("http_request", .{ .kind = .server });
+ defer span.deinit();
 
-    // Ensure span is ended and exported
-    defer span.end();
-    defer {
-        telemetry.endSpan(&span) catch |err| {
-            std.debug.print("Failed to export span: {}\n", .{err});
-        };
-    }
+ // Ensure span is ended and exported
+ defer span.end();
+ defer {
+ telemetry.endSpan(&span) catch |err| {
+ std.debug.print("Failed to export span: {}\n", .{err});
+ };
+ }
 
-    try span.setAttribute("http.method", .{ .string = "POST" });
-    try span.setAttribute("http.status_code", .{ .integer = 200 });
+ try span.setAttribute("http.method", .{ .string = "POST" });
+ try span.setAttribute("http.status_code", .{ .integer = 200 });
 
-    // Record metrics
-    try telemetry.recordCounter("requests.total", 1.0);
-    try telemetry.recordGauge("connections.active", 42.0);
-    try telemetry.recordHistogram("request.latency_ms", 23.5);
+ // Record metrics
+ try telemetry.recordCounter("requests.total", 1.0);
+ try telemetry.recordGauge("connections.active", 42.0);
+ try telemetry.recordHistogram("request.latency_ms", 23.5);
 }
 ```
 
@@ -795,7 +790,7 @@ defer allocator.free(traceparent);
 // Parse incoming traceparent header
 const incoming = "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01";
 if (logly.Telemetry.parseTraceparentHeader(incoming)) |ctx| {
-    std.debug.print("Continuing trace: {s}\n", .{ctx.traceId});
+ std.debug.print("Continuing trace: {s}\n", .{ctx.traceId});
 }
 ```
 
@@ -862,10 +857,10 @@ defer redactor.deinit();
 
 // Mask passwords in logs
 try redactor.addPattern(
-    "password",
-    .contains,
-    "password=",
-    "[REDACTED]",
+ "password",
+ .contains,
+ "password=",
+ "[REDACTED]",
 );
 
 logger.setRedactor(&redactor);
@@ -888,8 +883,8 @@ try logger.err("Database error", @src());
 
 // Get metrics snapshot
 if (logger.getMetrics()) |snapshot| {
-    std.debug.print("Total logs: {}\n", .{snapshot.totalRecords});
-    std.debug.print("Errors: {}\n", .{snapshot.errorCount});
+ std.debug.print("Total logs: {}\n", .{snapshot.totalRecords});
+ std.debug.print("Errors: {}\n", .{snapshot.errorCount});
 }
 ```
 
@@ -979,8 +974,8 @@ const logly = @import("logly");
 pub const panic = logly.panic;
 
 pub fn main() !void {
-    // Deliberate panic will be cleanly logged, stack traced, and flushed to disk
-    @panic("Simulated database connection crash!");
+ // Deliberate panic will be cleanly logged, stack traced, and flushed to disk
+ @panic("Simulated database connection crash!");
 }
 ```
 
@@ -1076,42 +1071,42 @@ var config = logly.Config.default();
 
 // Async logging for non-blocking writes
 config.asyncConfig = .{
-    .enabled = true,
-    .bufferSize = 8192,
-    .batchSize = 100,
-    .flushIntervalMs = 100,
-    .minFlushIntervalMs = 10,
-    .maxLatencyMs = 5000,
-    .overflowPolicy = .dropOldest,
-    .backgroundWorker = true,
+ .enabled = true,
+ .bufferSize = 8192,
+ .batchSize = 100,
+ .flushIntervalMs = 100,
+ .minFlushIntervalMs = 10,
+ .maxLatencyMs = 5000,
+ .overflowPolicy = .dropOldest,
+ .backgroundWorker = true,
 };
 
 // Compression for log files
 config.compression = .{
-    .enabled = true,
-    .algorithm = .deflate,
-    .level = .default,
-    .onRotation = true,
-    .keepOriginal = false,
-    .extension = ".gz",
+ .enabled = true,
+ .algorithm = .deflate,
+ .level = .default,
+ .onRotation = true,
+ .keepOriginal = false,
+ .extension = ".gz",
 };
 
 // Thread pool for parallel processing
 config.threadPool = .{
-    .enabled = true,
-    .threadCount = 4,       // 0 = auto-detect CPU cores
-    .queueSize = 10000,
-    .stackSize = 1024 * 1024,
-    .workStealing = true,
+ .enabled = true,
+ .threadCount = 4, // 0 = auto-detect CPU cores
+ .queueSize = 10000,
+ .stackSize = 1024 * 1024,
+ .workStealing = true,
 };
 
 // Scheduler for automatic maintenance
 config.scheduler = .{
-    .enabled = true,
-    .cleanupMaxAgeDays = 7,
-    .maxFiles = 10,
-    .compressBeforeCleanup = true,
-    .filePattern = "*.log",
+ .enabled = true,
+ .cleanupMaxAgeDays = 7,
+ .maxFiles = 10,
+ .compressBeforeCleanup = true,
+ .filePattern = "*.log",
 };
 
 logger.configure(config);
@@ -1121,10 +1116,10 @@ Or use convenient helper methods:
 
 ```zig
 var config = logly.Config.default()
-    .withAsync()
-    .withCompression()
-    .withThreadPool(4)
-    .withScheduler();
+ .withAsync()
+ .withCompression()
+ .withThreadPool(4)
+ .withScheduler();
 ```
 
 ## Log Levels
@@ -1353,7 +1348,6 @@ Logly.Zig is designed for high-performance logging with minimal overhead. Below 
 > [!NOTE]
 > Benchmark results may vary based on operating system, environment, Zig version, hardware specifications, and software configurations.
 
-
 ### Reproducing the Benchmark Results
 
 To reproduce the benchmark table above locally, run the benchmark executable included with the repository. The benchmark implementation is at [bench/benchmark.zig](bench/benchmark.zig) and is licensed under the repository's `LICENSE` (MIT) in the project root.
@@ -1374,7 +1368,6 @@ zig build -p zig-out
 > The benchmark code uses a null output path (NUL on Windows, /dev/null on POSIX) during tests so console/file I/O does not bottleneck results; you can inspect [bench/benchmark.zig](bench/benchmark.zig) for details and tune `BENCHMARK_ITERATIONS`/`WARMUP_ITERATIONS` to extend runs.
 > The printed results include the benchmark name, operations per second, average latency (ns), and a short notes column indicating the operation. Results will vary by OS, Zig version, hardware, and environment.
 > for each latest release benchmark can be found in each [releases page](https://github.com/muhammad-fiaz/logly.zig/releases).
-
 
 #### Performance Notes
 
@@ -1475,3 +1468,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 - **Issues**: https://github.com/muhammad-fiaz/logly.zig/issues
 - **Rust Version**: https://github.com/muhammad-fiaz/logly-rs
 - **Python Version**: https://github.com/muhammad-fiaz/logly
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
